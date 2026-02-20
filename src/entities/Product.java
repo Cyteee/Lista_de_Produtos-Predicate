@@ -39,9 +39,6 @@ public class Product {
 
     @Override
     public String toString() {
-        return "Product{" +
-                "name='" + name + '\'' +
-                ", price=" + price +
-                '}';
+        return "Nome do produto: " + name + ", preco: " + price;
     }
 }
