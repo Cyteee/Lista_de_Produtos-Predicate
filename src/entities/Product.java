@@ -29,6 +29,14 @@ public class Product {
         this.price = price;
     }
 
+    public static boolean staticProductPredicate(Product p){
+        return p.getPrice() >= 100.0;
+    }
+
+    public boolean nonStaticProductPredicate(){
+        return price >= 100.0;
+    }
+
     @Override
     public String toString() {
         return "Product{" +
@@ -36,6 +44,4 @@ public class Product {
                 ", price=" + price +
                 '}';
     }
-
-
 }

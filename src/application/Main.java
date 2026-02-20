@@ -20,7 +20,7 @@ public class Main {
         list.add(new Product("Monitor AOC 27", 1100.0));
         list.add(new Product("Bola de futebol", 80.0));
 
-        list.removeIf(new ProductPredicate());
+        list.removeIf(Product::staticProductPredicate);
 
         for (Product p : list){
             System.out.println(p);
